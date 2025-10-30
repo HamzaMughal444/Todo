@@ -2,87 +2,155 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
 }
 
 body {
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;
   background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 h1 {
-  padding: 70px;
+  padding: 60px 20px;
   font-size: 3rem;
   color: white;
   text-align: center;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
 }
 
 #todo {
   width: 400px;
-  height: 260px;
-  margin: auto;
-  display: flex;
-  justify-content: center;
+  min-height: 280px;
+  padding: 20px;
   border-radius: 15px;
-  box-shadow: 0px 0px 5px;
-  background-color: transparent;
-  backdrop-filter: blur(0.8px);
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 15px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+#result div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+#result div .btn-group {
+  display: flex;
+  gap: 8px;
+  margin-right: 0;
+}
+
+#result div button {
+  width: 70px;
+  height: 32px;
+  border: none;
+  border-radius: 5px;
+  background-color: #d1cdcd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#result div button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+#result {
+  width: 100%;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  padding-right: 0;
 }
 
 #text {
-  padding: 35px 0px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
 }
 
 input {
   width: 240px;
-  height: 35px;
-  border-radius: 4px;
-  padding: 5px;
-  border: none;
+  height: 40px;
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  outline: none;
 }
 
 button {
-  width: 80px;
-  height: 35px;
-  border-radius: 5px;
+  height: 40px;
+  width: 90px;
   border: none;
-  background-color: rgb(209, 205, 205);
+  border-radius: 5px;
+  background-color: #d1cdcd;
   cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
 }
 
-#result {
-  font-size: larger;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  gap: 10px;
-  margin-top: 20px;
+button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.03);
 }
 
-
- @media (max-width: 500px) {
-    h1 {
-      font-size: 2rem;
-      /* padding: 45px 20px; */
-    }
-
-    #todo {
-      width: 80%;
-      height: auto;
-      padding: 20px 5px;
-      /* margin-top: 50px; */
-    }
-
-    input, button {
-      margin-top: 10px;
-      width: 100%;
-    }
-
-    #text {
-      text-align: center;
-      padding: 20px 0;
-    }
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+    padding: 50px 10px;
   }
+
+  #todo {
+    width: 80%;
+  }
+
+  input {
+    width: 180px;
+  }
+
+  button{
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 2rem;
+    padding: 40px 10px;
+  }
+
+  #todo {
+    width: 90%;
+    padding: 15px;
+  }
+
+  #text {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input,
+  button {
+    width: 100%;
+  }
+}

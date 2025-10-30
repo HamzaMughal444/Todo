@@ -13,8 +13,8 @@ function addTodo(){
     for(let i = 0; i < array.length; i++){
         result.innerHTML += `<div>
         ${array[i]}
-        <button id="btnss" onclick="deleteTodo()">Delete</button>
-        <button id="btnss" onclick="editTodo()">Edit</button>
+        <button id="btnss" onclick="deleteTodo(${i})">Delete</button>
+        <button id="btnss" onclick="editTodo(${i})">Edit</button>
         </div>`
     }
     todoInput.value= ""
@@ -27,6 +27,8 @@ function deleteTodo(index){
         result.innerHTML += `<div>
         ${array[i]}
         <button onclick="deleteTodo()">Delete</button>
+                <button id="btnss" onclick="editTodo(${i})">Edit</button>
+
         </div>`
     }
 }
@@ -39,7 +41,9 @@ function editTodo(index){
     for(let i = 0; i < array.length; i++){
         result.innerHTML += `<div>
         ${array[i]}
+        <button id="btnss" onclick="deleteTodo(${i})">Delete</button>
         <button onclick="editTodo()">Edit</button>
+
         </div>`
     }  
 }
