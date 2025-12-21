@@ -1,21 +1,19 @@
-/* ===== Reset ===== */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
-/* ===== Background (NO IMAGE) ===== */
 body {
   min-height: 100vh;
   background: linear-gradient(135deg, #667eea, #764ba2);
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
+  padding-top: 80px;
 }
 
-/* ===== Main Container ===== */
 #container {
   width: 100%;
   display: flex;
@@ -23,7 +21,6 @@ body {
   align-items: center;
 }
 
-/* ===== Heading ===== */
 h1 {
   margin-bottom: 25px;
   font-size: 2.6rem;
@@ -31,7 +28,6 @@ h1 {
   letter-spacing: 1px;
 }
 
-/* ===== Todo Card ===== */
 #todo {
   width: 420px;
   padding: 25px;
@@ -41,7 +37,6 @@ h1 {
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
 }
 
-/* ===== Input Section ===== */
 #text {
   display: flex;
   gap: 10px;
@@ -75,14 +70,12 @@ input {
   transform: translateY(-2px);
 }
 
-/* ===== Todo List ===== */
 #result {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-/* ===== Single Todo ===== */
 #result div {
   background: rgba(255, 255, 255, 0.25);
   padding: 10px 12px;
@@ -94,16 +87,9 @@ input {
   font-size: 0.95rem;
 }
 
-/* ===== Buttons ===== */
-/* #result div .btn-group {
-  display: flex;
-  gap: 4px; 
-} */
-
-
 .btn-group {
   display: flex;
-  gap: 4px;   /* 👈 gap yahin control hota hai */
+  gap: 4px;
 }
 
 .btn-group button {
@@ -111,7 +97,6 @@ input {
   height: 30px;
   background-color: none;
 }
-
 
 #result div button {
   width: 60px;
@@ -127,7 +112,6 @@ input {
   transform: scale(1.05);
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 500px) {
   #todo {
     width: 90%;
